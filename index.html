@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>João Carlos | Desenvolvedor RPA, Python & IA</title>
+  <meta name="description" content="Portfólio de João Carlos, Desenvolvedor RPA na GAM Distribuidora: Python, Airflow, Flask, React, Streamlit, LLMs/RAG, integrações com ERP e SQL." />
+  <meta name="theme-color" content="#0131CD" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <header class="header" id="header">
+    <a href="#home" class="logo">João<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#home" class="active">Início</a>
+      <a href="#servicos">Especialidades</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#skills">Competências</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HOME ============ -->
+    <section class="hero" id="home">
+      <div class="hero-img reveal">
+        <div class="oval" id="oval">
+          <!-- Para usar sua foto: salve como assets/foto.jpg (o script troca automaticamente) -->
+          <svg id="ovalArt" viewBox="0 0 420 560" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ilustração de um desenvolvedor diante de uma lua azul">
+            <defs>
+              <clipPath id="clip"><ellipse cx="210" cy="280" rx="210" ry="280"/></clipPath>
+              <radialGradient id="moon" cx="40%" cy="35%" r="75%">
+                <stop offset="0" stop-color="#6aa9ff"/>
+                <stop offset="0.6" stop-color="#2f6fe0"/>
+                <stop offset="1" stop-color="#16408f"/>
+              </radialGradient>
+              <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0.55" stop-color="#000" stop-opacity="0"/>
+                <stop offset="1" stop-color="#000" stop-opacity=".85"/>
+              </linearGradient>
+            </defs>
+            <g clip-path="url(#clip)">
+              <rect width="420" height="560" fill="#02060f"/>
+              <circle cx="215" cy="215" r="200" fill="url(#moon)"/>
+              <circle cx="300" cy="150" r="26" fill="#1a4aa8" opacity=".55"/>
+              <circle cx="150" cy="290" r="14" fill="#1a4aa8" opacity=".45"/>
+              <g font-family="Poppins, monospace" font-weight="600" fill="#04122b" opacity=".6">
+                <text x="40" y="120" font-size="26">&lt;/&gt;</text>
+                <text x="320" y="90" font-size="22">{ }</text>
+                <text x="330" y="260" font-size="20">py</text>
+                <text x="48" y="230" font-size="18">SELECT *</text>
+              </g>
+              <path d="M10 560 C30 450 120 408 210 402 C300 408 390 450 410 560 Z" fill="#070a10"/>
+              <path d="M170 380 L210 470 L250 380 Z" fill="#e6ecf5" opacity=".9"/>
+              <path d="M150 400 L210 560 L120 560 Z" fill="#04060a"/>
+              <path d="M270 400 L210 560 L300 560 Z" fill="#04060a"/>
+              <rect x="186" y="330" width="48" height="64" rx="18" fill="#c3b0a8"/>
+              <ellipse cx="210" cy="270" rx="64" ry="82" fill="#d4bfb5"/>
+              <path d="M140 262 C130 170 190 150 225 158 C275 150 292 210 282 266 C276 232 262 214 230 212 C196 214 160 222 148 266 Z" fill="#070509"/>
+              <path d="M146 250 C120 250 118 300 150 322 C146 296 148 272 154 252 Z" fill="#070509"/>
+              <rect width="420" height="560" fill="url(#fade)"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <div class="hero-text">
+        <h1 class="reveal">Olá, eu sou o <span class="shiny">João</span></h1>
+        <h2 class="reveal"><span id="pre">Sou</span> <span class="accent typed" id="typed"></span><span class="cursor"></span></h2>
+        <p class="reveal">
+          Desenvolvedor RPA na <strong>GAM Distribuidora</strong> e estudante de Análise e Desenvolvimento de Sistemas no <strong>IFSC</strong>.
+          Tiro tarefas manuais e repetitivas das pessoas com robôs, integrações entre sistemas e aplicações internas com inteligência artificial.
+        </p>
+
+        <div class="socials reveal">
+          <a href="https://www.linkedin.com/in/jcbernardoj" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11.5H3V9.75zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.05 3.78-2.05 4.04 0 4.78 2.66 4.78 6.1v5.85h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75v5.29h-4V9.75z"/></svg>
+          </a>
+          <a href="#projetos" aria-label="Projetos">
+            <svg viewBox="0 0 24 24"><path d="M8.7 16.6 4.1 12l4.6-4.6L7.3 6 1.3 12l6 6 1.4-1.4zm6.6 0 4.6-4.6-4.6-4.6L16.7 6l6 6-6 6-1.4-1.4z"/></svg>
+          </a>
+          <a href="#contato" aria-label="Contato">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm8 7.2L4 6.5V8l8 4.7L20 8V6.5l-8 4.7z"/></svg>
+          </a>
+          <a href="https://github.com/JuniorBernardo" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          </a>
+        </div>
+
+        <div class="exp-badge reveal">
+          <strong id="expYears" data-start="2026-01-01">1 ano</strong>
+          <span>de experiência como desenvolvedor<br/>desde <b>2026</b> na GAM Distribuidora</span>
+        </div>
+
+        <a href="#contato" class="btn reveal">Fale comigo</a>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div class="track">
+      <span>Python</span><span>IBM RPA</span><span>Apache Airflow</span><span>Flask</span><span>React</span><span>Streamlit</span><span>LLMs</span><span>RAG</span><span>SQL</span><span>ERP Senior</span><span>Web services</span><span>Claude Code</span>
+      <span>Python</span><span>IBM RPA</span><span>Apache Airflow</span><span>Flask</span><span>React</span><span>Streamlit</span><span>LLMs</span><span>RAG</span><span>SQL</span><span>ERP Senior</span><span>Web services</span><span>Claude Code</span>
+    </div></div>
+
+    <!-- ============ ESPECIALIDADES ============ -->
+    <section class="section" id="servicos">
+      <h2 class="title reveal">Minhas <span class="accent">especialidades</span></h2>
+      <div class="cards">
+        <article class="card spot reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2 9.5 7.5 4 8l4 4-1 5.5L12 15l5 2.5L16 12l4-4-5.5-.5L12 2z"/></svg></div>
+          <h3>Automação RPA</h3>
+          <p>Robôs em Python e IBM RPA que automatizam tarefas repetitivas e processos operacionais, com tratamento de erros e monitoramento.</p>
+        </article>
+        <article class="card spot reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M4 5h16v4H4zm0 5h16v4H4zm0 5h16v4H4zM6 6.5v1h2v-1zm0 5v1h2v-1zm0 5v1h2v-1z"/></svg></div>
+          <h3>Orquestração com Airflow</h3>
+          <p>DAGs padronizadas que agendam e acompanham os robôs, com proteções contra tarefas travadas.</p>
+        </article>
+        <article class="card spot reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a4 4 0 0 1 4 4v1h1a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3v-6a3 3 0 0 1 3-3h1V6a4 4 0 0 1 4-4zm-2 9a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm4 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg></div>
+          <h3>IA com LLMs e RAG</h3>
+          <p>Assistentes que respondem em linguagem natural usando busca semântica (embeddings e banco vetorial) sobre o conhecimento da empresa.</p>
+        </article>
+        <article class="card spot reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 3h18v14H3zm2 2v10h14V5zm-3 14h20v2H2z"/></svg></div>
+          <h3>Aplicações web internas</h3>
+          <p>Backend em Python (Flask) e frontend em React ou Streamlit, entregando ferramentas que até quem não é técnico consegue usar.</p>
+        </article>
+        <article class="card spot reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3C7 3 3 4.6 3 6.5v11C3 19.4 7 21 12 21s9-1.6 9-3.5v-11C21 4.6 17 3 12 3zm0 2c4 0 7 1 7 1.5S16 8 12 8 5 7 5 6.5 8 5 12 5zm0 14c-4 0-7-1-7-1.5v-2.2c1.6.9 4.3 1.7 7 1.7s5.4-.8 7-1.7v2.2c0 .5-3 1.5-7 1.5z"/></svg></div>
+          <h3>Dados e modelagem</h3>
+          <p>SQL, modelagem de dados e extração/manipulação de informações, incluindo web scraping quando preciso.</p>
+        </article>
+        <article class="card spot reveal">
+          <div class="icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1 15-4-4 1.4-1.4L11 14.2l5.6-5.6L18 10z"/></svg></div>
+          <h3>Integração com ERP</h3>
+          <p>Web services para integrar os robôs direto ao ERP, sem depender da interface do sistema.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE ============ -->
+    <section class="section alt" id="sobre">
+      <div class="about">
+        <div class="reveal">
+          <h2 class="title" style="text-align:left;margin-bottom:18px">Muito prazer,<br/>sou <span class="accent">João Carlos</span></h2>
+          <p>Sou Desenvolvedor RPA na GAM e estudante de Análise e Desenvolvimento de Sistemas no IFSC. Meu trabalho é tirar tarefas manuais e repetitivas das pessoas, seja com robô, integração entre sistemas ou aplicações internas com inteligência artificial.</p>
+          <p>No dia a dia, desenvolvo automações em Python e IBM RPA, orquestradas pelo Apache Airflow, e crio web services no ERP para integrar os robôs direto ao sistema.</p>
+          <p>Antes de desenvolver, atuei como Técnico de TI (suporte, hardware, redes e atendimento ao usuário). Foi lá que aprendi a entender o problema do usuário antes de escrever a primeira linha de código.</p>
+          <a class="btn" href="#contato">Vamos conversar</a>
+        </div>
+        <ul class="reveal">
+          <li class="spot"><b>Assistente de RPA com LLM</b>Colaboradores consultam e entendem os robôs da empresa em linguagem natural, com RAG e busca semântica.</li>
+          <li class="spot"><b>Portal de solicitações de automação</b>Ideias de automação entram em um fluxo único, em que as áreas podem relatar robôs e manutenções.</li>
+          <li class="spot"><b>De ponta a ponta</b>Backend em Python/Flask e frontend em React/Streamlit, criando soluções para administradores, desenvolvedores e usuários não técnicos.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS ============ -->
+    <section class="section alt" id="projetos">
+      <h2 class="title reveal">Meus <span class="accent">trabalhos</span></h2>
+
+      <div class="filters reveal" id="filters">
+        <button class="filter active" data-f="all">Todos</button>
+        <button class="filter" data-f="automacao">Automação</button>
+        <button class="filter" data-f="ia">IA</button>
+        <button class="filter" data-f="web">Web</button>
+        <button class="filter" data-f="dados">Dados</button>
+        <button class="filter" data-f="pessoal">Pessoal</button>
+      </div>
+
+      <div class="projects" id="projects">
+        <article class="project spot reveal" data-cat="pessoal web dados">
+          <span class="tag">Projeto pessoal · Web · Dados</span>
+          <h3>Sistema de gestão da Imobiliária Aqui</h3>
+          <p>Sistema web da imobiliária, desenvolvido por mim, que centraliza a operação e gera os PDFs dos documentos para assinatura. Recebe de volta o andamento das assinaturas e se integra à extensão do Chrome para agilizar a DocuSign e o anúncio dos imóveis.</p>
+          <div class="chips small"><span>Sistema web</span><span>PDF</span><span>Integrações</span></div>
+        </article>
+
+        <article class="project spot reveal" data-cat="pessoal web automacao">
+          <span class="tag">Projeto pessoal · Web · Automação</span>
+          <h3>Extensão Chrome para a Imobiliária Aqui</h3>
+          <p>Dentro do Chrome, preenche o envelope na DocuSign (anexa o PDF do sistema, cadastra quem assina na ordem certa, posiciona os campos de assinatura e data e acompanha quem já assinou) e o cadastro do imóvel na Tecimob. A pessoa da equipe sempre confere antes de enviar ou publicar.</p>
+          <div class="chips small"><span>Chrome Extension</span><span>JavaScript</span><span>DocuSign</span><span>Tecimob</span></div>
+        </article>
+
+        <article class="project spot reveal" data-cat="ia web">
+          <span class="tag">IA · Web</span>
+          <h3>Assistente de RPA com LLM e RAG</h3>
+          <p>Ferramenta interna em que os colaboradores consultam e entendem os robôs da empresa em linguagem natural. Usa busca semântica (embeddings + banco vetorial) e respostas adaptadas ao perfil de cada usuário.</p>
+          <div class="chips small"><span>LLM</span><span>RAG</span><span>Pinecone</span><span>Flask</span></div>
+        </article>
+
+        <article class="project spot reveal" data-cat="web automacao">
+          <span class="tag">Web · Automação</span>
+          <h3>Portal de solicitações de automação</h3>
+          <p>Aplicação ponta a ponta para as áreas pedirem automações e relatarem manutenções, com visões para administradores, desenvolvedores e usuários não técnicos.</p>
+          <div class="chips small"><span>Python</span><span>React</span><span>Streamlit</span></div>
+        </article>
+
+        <article class="project spot reveal" data-cat="automacao dados">
+          <span class="tag">Automação · Dados</span>
+          <h3>Robôs integrados ao ERP via web services</h3>
+          <p>Web services criados no ERP para os robôs integrarem direto ao sistema, sem depender da interface, o que torna a automação mais estável.</p>
+          <div class="chips small"><span>ERP Senior</span><span>Web services</span><span>Python</span></div>
+        </article>
+
+        <article class="project spot reveal" data-cat="automacao">
+          <span class="tag">Automação</span>
+          <h3>Orquestração de robôs no Airflow</h3>
+          <p>DAGs com padrão único, execução remota, agendamento e camadas de proteção contra tarefas penduradas.</p>
+          <div class="chips small"><span>Airflow</span><span>Python</span><span>SSH</span></div>
+        </article>
+
+        <article class="project spot reveal" data-cat="automacao">
+          <span class="tag">Automação</span>
+          <h3>Migração de IBM RPA para Python</h3>
+          <p>Refatoração de robôs antigos para projetos Python modulares, preservando todas as regras de negócio.</p>
+          <div class="chips small"><span>IBM RPA</span><span>Python</span><span>Refatoração</span></div>
+        </article>
+
+        <article class="project spot reveal" data-cat="dados automacao">
+          <span class="tag">Dados · Automação</span>
+          <h3>Extração e tratamento de dados</h3>
+          <p>Coleta (inclusive web scraping), manipulação e integração de dados entre plataformas e sistemas internos, com tratamento de erros e documentação.</p>
+          <div class="chips small"><span>Web scraping</span><span>SQL</span><span>Excel</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ LINHA DO TEMPO ============ -->
+    <section class="section" id="experiencia">
+      <h2 class="title reveal">Experiência e <span class="accent">formação</span></h2>
+      <p class="sub reveal">Minha trajetória, dos primeiros passos até hoje.</p>
+
+      <div class="tline">
+        <div class="tl-item right reveal">
+          <span class="tl-dot"></span>
+          <div class="tl-card spot">
+            <span class="year">2024</span><span class="kind">Experiência</span>
+            <h4>Assistente de TI</h4>
+            <p>Suporte técnico a usuários, manutenção de hardware e software, redes e atendimento. Foi aqui que aprendi a entender o problema antes de escrever código.</p>
+          </div>
+        </div>
+        <div class="tl-item left reveal">
+          <span class="tl-dot"></span>
+          <div class="tl-card spot">
+            <span class="year">2025 <i>–</i> 2027</span><span class="kind edu">Formação</span>
+            <h4>IFSC · Análise e Desenvolvimento de Sistemas</h4>
+            <p>Curso superior de tecnologia no Instituto Federal de Santa Catarina. Conclusão prevista para 2027.</p>
+          </div>
+        </div>
+        <div class="tl-item right reveal">
+          <span class="tl-dot now"></span>
+          <div class="tl-card spot">
+            <span class="year">2026 <i>–</i> Atual</span><span class="kind">Experiência</span><span class="dur" id="expDur" data-start="2026-01-01"></span>
+            <h4>Desenvolvedor RPA · GAM Distribuidora</h4>
+            <p>Automação de tarefas e processos operacionais, extração e manipulação de dados, integração com plataformas e sistemas internos, web services no ERP, orquestração no Airflow, tratamento de erros, monitoramento e documentação.</p>
+          </div>
+        </div>
+        <div class="tl-item right reveal">
+          <span class="tl-dot future"></span>
+          <div class="tl-card spot future">
+            <span class="year">2027</span><span class="kind edu">Próximo passo</span>
+            <h4>Conclusão da graduação</h4>
+            <p>Tecnólogo em Análise e Desenvolvimento de Sistemas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPETÊNCIAS ============ -->
+    <section class="section alt" id="skills">
+      <h2 class="title reveal">Minhas <span class="accent">competências</span></h2>
+      <p class="sub reveal">Tudo o que eu sei fazer na prática, com ou sem certificado.</p>
+      <div class="panel active all">
+        <div class="comp spot"><h4>Python</h4><p>Linguagem principal: automações, APIs, scripts de dados e backends.</p></div>
+        <div class="comp spot"><h4>Flask</h4><p>APIs e backends para as ferramentas internas.</p></div>
+        <div class="comp spot"><h4>React</h4><p>Interfaces web para portais e painéis.</p></div>
+        <div class="comp spot"><h4>Streamlit</h4><p>Protótipos e ferramentas de dados no ar em pouco tempo.</p></div>
+        <div class="comp spot"><h4>HTML, CSS e JavaScript</h4><p>Sites responsivos e animações, como este portfólio.</p></div>
+        <div class="comp spot"><h4>RPA com Python e IBM RPA</h4><p>Robôs que executam tarefas repetitivas e processos operacionais.</p></div>
+        <div class="comp spot"><h4>Apache Airflow</h4><p>DAGs, agendamento, pools e proteção contra tarefas travadas.</p></div>
+        <div class="comp spot"><h4>Web scraping</h4><p>Extração de dados de sites e plataformas.</p></div>
+        <div class="comp spot"><h4>Tratamento de erros e monitoramento</h4><p>Retentativas, logs claros e alertas para os robôs não pararem em silêncio.</p></div>
+        <div class="comp spot"><h4>Migração de legado</h4><p>De IBM RPA para projetos Python modulares, preservando as regras de negócio.</p></div>
+        <div class="comp spot"><h4>LLMs</h4><p>Integração de modelos de linguagem em ferramentas internas.</p></div>
+        <div class="comp spot"><h4>RAG</h4><p>Respostas baseadas em documentos da empresa, com busca semântica.</p></div>
+        <div class="comp spot"><h4>Embeddings e banco vetorial</h4><p>Indexação e consulta com Pinecone.</p></div>
+        <div class="comp spot"><h4>Claude Code e MCP</h4><p>Desenvolvimento assistido por IA e conectores que ligam a IA aos dados.</p></div>
+        <div class="comp spot"><h4>Respostas por perfil de usuário</h4><p>O mesmo assistente fala de um jeito para o técnico e de outro para quem não é.</p></div>
+        <div class="comp spot"><h4>SQL</h4><p>Consultas e manipulação de dados.</p></div>
+        <div class="comp spot"><h4>Modelagem de dados</h4><p>Estruturas de tabelas pensadas para o uso real.</p></div>
+        <div class="comp spot"><h4>Oracle e PostgreSQL</h4><p>Acesso a bancos pelos robôs e aplicações.</p></div>
+        <div class="comp spot"><h4>ERP Senior e web services</h4><p>Integração direta com o ERP, sem depender da interface.</p></div>
+        <div class="comp spot"><h4>Excel e Google Sheets</h4><p>Leitura, tratamento e gravação automatizados.</p></div>
+        <div class="comp spot"><h4>Git e CI/CD</h4><p>Versionamento e deploy padronizado das automações.</p></div>
+        <div class="comp spot"><h4>Boas práticas</h4><p>SOLID, PEP 8, type hints e código modular.</p></div>
+        <div class="comp spot"><h4>Documentação</h4><p>Processos automatizados descritos para o time dar manutenção.</p></div>
+        <div class="comp spot"><h4>Entender o problema do usuário</h4><p>Escutar antes de codar, aprendizado vindo do suporte.</p></div>
+        <div class="comp spot"><h4>Edição de vídeo</h4><p>Cortes, ritmo e narrativa no Adobe Premiere Pro.</p></div>
+        <div class="comp spot"><h4>Edição de imagem</h4><p>Tratamento e composição no Adobe Photoshop.</p></div>
+        <div class="comp spot"><h4>Design de interfaces</h4><p>Layout, cores e animação aplicados a sites e ferramentas.</p></div>
+        <div class="comp spot"><h4>Suporte técnico</h4><p>Atendimento ao usuário e resolução de incidentes.</p></div>
+        <div class="comp spot"><h4>Hardware e software</h4><p>Manutenção de computadores e sistemas.</p></div>
+        <div class="comp spot"><h4>Redes</h4><p>Noções práticas de redes no dia a dia de TI.</p></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="section contact" id="contato">
+      <h2 class="title reveal">Fale <span class="accent">comigo</span></h2>
+      <p class="contact-text reveal">Quer trocar ideia sobre automação, dados ou IA aplicada? Me chame no LinkedIn.</p>
+      <a class="btn big reveal" href="https://www.linkedin.com/in/jcbernardoj" target="_blank" rel="noopener">Falar no LinkedIn</a>
+      <a class="btn big reveal" href="https://github.com/JuniorBernardo" target="_blank" rel="noopener" style="margin-left:12px">Ver GitHub</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> João Carlos. Todos os direitos reservados.</span>
+    <a href="#home" class="to-top" aria-label="Voltar ao topo">↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
